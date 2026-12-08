@@ -2,7 +2,6 @@
 
 ## Aim
 To design and simulate Y=(A+BC)' circuit using Synopsys EDA tools, analyze its electrical characteristics, and study its transient response
-
 ## Tools Required
 
 ### Synopsys EDA Suite
