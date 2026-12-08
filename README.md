@@ -1,6 +1,5 @@
 # Ex No: 02 - Design-and-Simulation-of-a-CMOS-AOI21-Complex-Gate-using-EDA-tools
 
-
 ## Aim
 To design and simulate Y=(A+BC)' circuit using Synopsys EDA tools, analyze its electrical characteristics, and study its transient response
 
